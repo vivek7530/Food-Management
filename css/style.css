@@ -6,6 +6,10 @@ body {
   overflow-x: hidden;
 }
 
+.boldfont{
+  font-weight: bold;
+}
+
 .layout_padding {
   padding: 90px 0;
 }
@@ -162,7 +166,7 @@ a:focus {
 }
 
 .custom_nav-container .navbar-nav {
-  padding-left: 18%;
+  padding-left: 25%;
 }
 
 .custom_nav-container .navbar-nav .nav-item .nav-link {
@@ -205,11 +209,19 @@ a:focus {
   margin: 0 10px;
 }
 
-.user_option .user_link {
-  color: #ffffff;
+.dropdown{
+  margin-right: 50px;
 }
-
-.user_option .user_link:hover {
+.user_option .dropdown .dropdown-toggle{
+  background:none; border:none; color: white;
+}
+.user_option .dropdown .dropdown-toggle i:hover{
+  color: #ffbe33;
+}
+.dropdown-menu .dropdown-item{
+  width: 87%;
+}
+.user_option .dropdown .dropdown-menu .dropdown-item:hover{
   color: #ffbe33;
 }
 
@@ -225,15 +237,15 @@ a:focus {
           align-items: center;
 }
 
-.user_option .cart_link svg {
+.user_option .cart_link i{
   width: 17px;
   height: auto;
-  fill: #ffffff;
+  color: white;
   margin-bottom: 2px;
 }
 
-.user_option .cart_link:hover svg {
-  fill: #ffbe33;
+.user_option .cart_link:hover i{
+  color: #ffbe33;
 }
 
 .user_option .order_online {
@@ -250,6 +262,8 @@ a:focus {
 .user_option .order_online:hover {
   background-color: #e69c00;
 }
+
+
 
 .custom_nav-container .navbar-toggler {
   outline: none;
@@ -465,7 +479,8 @@ a:focus {
   background-color: #e69c00;
 }
 
-.offer_section .box .detail-box a svg {
+.offer_section .box .detail-box a i {
+  font-size: 18px;
   width: 20px;
   height: auto;
   margin-left: 5px;
@@ -563,6 +578,7 @@ a:focus {
 }
 
 .food_section .box .options a {
+  font-size: 18px;
   width: 40px;
   height: 40px;
   border-radius: 100%;
@@ -578,10 +594,10 @@ a:focus {
           align-items: center;
 }
 
-.food_section .box .options a svg {
+.food_section .box .options a i {
   width: 18px;
   height: auto;
-  fill: #ffffff;
+  color: #ffffff;
 }
 
 .food_section .box:hover .img-box img {
@@ -816,6 +832,12 @@ a:focus {
   padding: 0 15px;
 }
 
+.client_section .owl-carousel .owl-nav button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .client_section .owl-carousel .owl-nav .owl-prev,
 .client_section .owl-carousel .owl-nav .owl-next {
   width: 45px;
@@ -898,7 +920,180 @@ a:focus {
   background-color: #e69c00;
 }
 
-/* footer section*/
+
+/* =========  Sign Up & Log input ======= */
+
+.divider-text{
+  position: relative;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.divider-text span{
+  padding: 7px;
+  font-size: 12px;
+  position: relative;
+  z-index: 2;
+  bottom: 13px;
+}
+
+.divider-text:after{
+  content: "";
+  position: absolute;
+  width: 100%;
+  border-bottom: 1px solid #ddd;
+  top: 555;
+  left: 0;
+}
+
+.social-media .btn-gmail{
+  background: orangered;
+  text-align: center;
+}
+.social-media .btn-gmail:hover{
+  color: white;
+}
+.social-media a i{
+  padding: 0 8px;
+}
+.social-media .btn-facebook{
+  background: 	#4267B2;
+}
+.social-media .btn-facebook:hover{
+  color: white;
+}
+.social-media a{
+  color: white;
+}
+
+.text-center button{
+  width: 100%;
+}
+/* =========  Sign Up & Log in End ======= */
+
+
+#ordernow{
+  font-size: 17px;
+    width: 150px;
+    background-color: #ffbe33;
+    color: #ffffff;
+    border-radius: 45px;
+    -webkit-transition: all 0.3s;
+    transition: all 0.3s;
+    border: none;
+    font-family: "Open Sans";
+}
+#ordernow i{
+    font-size: 18px;
+    width: 20px;
+    height: auto;
+    margin-left: 5px;
+    color: #ffffff;
+    align-self: center;
+}
+
+/* ========================== */
+
+.offer_section .box .detail-box a {
+  display: inline-block;
+  padding: 8px 30px;
+  background-color: #ffbe33;
+  color: #ffffff;
+  border-radius: 45px;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  border: none;
+}
+
+.offer_section .box .detail-box #addcart {
+  display: inline-block;
+  padding: 8px 6px;
+  background-color: #ffbe33;
+  color: #ffffff;
+  border-radius: 45px;
+  -webkit-transition: all 0.3s;
+  transition: all 0.3s;
+  border: none;
+}
+
+
+.offer_section .box .detail-box a i {
+  font-size: 18px;
+  height: auto;
+  color: #ffffff;
+  margin-right: 4px;
+}
+
+
+.crud-operation td{
+  text-align: left;
+}
+/* =================================  CRUD/ ADD PRODUCT TABLE CSS  ==============================*/
+
+.main-div{
+  width: 100%; height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 50px 0 0 0;
+}
+
+.center-div{
+  width: 90%;
+  height: 80vh;
+  background-color: #00DBDE;
+  background-image: linear-gradient(90deg, #00DBDE 0%, #FC00FF 100%);
+
+  padding: 20px 0 0 0;
+  box-shadow: 0 10px 20px 0 rgba(0,0,0,0.3);
+  border-radius: 10px;
+  margin: 0 0 60px 0;
+}
+
+.display-table{
+  border-collapse: collapse;
+  background-color: #fff;
+  box-shadow: 0 10px 20px 0 rgba(0,0,0,0.3);
+  border-radius: 10px;
+  margin: auto;
+  width: 85%;
+}
+
+.title-table{
+  font-size: 35px;
+  color: #000;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.display-table th,td{
+  border: 1px solid #f2f2f2;
+  padding: 15px 30px;
+  text-align: center;
+  color: grey;
+}
+
+.display-table th{ text-transform: uppercase;  }
+.display-table td{ font-size: 15px;    }
+
+.email-style{
+  font-weight: bold;
+  color: white;
+  display: inline-block;
+  background: #28a745;
+  border-radius: 2px;
+  line-height: 30px;
+  padding: 0 14px;
+  margin: 10px;
+}
+.fa{    font-size: 18px;    }
+.fa-edit{   color: #63c76a; }
+.fa-trash{  color: #ff0000; }
+
+/*=========================================== footer section ===============================*/
 .footer_section {
   background-color: #222831;
   color: #ffffff;
